@@ -24,7 +24,7 @@ Open your browser at: **`http://localhost:8501`**
 ### 1. The Hook 
 > *"Up to 80% of health outcomes are determined outside the hospital—by food insecurity, housing hazards, and transit deserts. Doctors spot these barriers every day and write them into EHR notes, but that's where the road ends. A diabetic patient missing dialysis because their bus route was cut is left to navigate bureaucratic NGOs alone. We built the SDoH Last-Mile Broker: an autonomous multi-agent swarm that turns a doctor's note into an actual solved social intervention."*
 
-### 2. Live Demo Walkthrough 
+### 2. simple Walkthrough 
 1. **Clinical Note Ingestion**: Select *Case 1: Maria Rodriguez* (Diabetic patient in transit desert `75216` with HbA1c of 10.4%).
 2. **Cybersecurity Layer**: Show real-time HIPAA Safe Harbor redaction (masking names, SSNs, phone numbers into cryptographic surrogates) before any third-party query. Click **"Test Tamper Defense"** to prove SHA-256 Merkle ledger integrity!
 3. **AIML SDoH Detective**: Show automated extraction of **ICD-10 Z-Code `Z59.82` (Transportation Insecurity)** with supporting clinical evidence.
