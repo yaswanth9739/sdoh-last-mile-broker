@@ -19,9 +19,8 @@ Open your browser at: **`http://localhost:8501`**
 
 ---
 
-## 🎯 quick demo of the project
 
-### 1. The Hook 
+### 
 > *"Up to 80% of health outcomes are determined outside the hospital—by food insecurity, housing hazards, and transit deserts. Doctors spot these barriers every day and write them into EHR notes, but that's where the road ends. A diabetic patient missing dialysis because their bus route was cut is left to navigate bureaucratic NGOs alone. We built the SDoH Last-Mile Broker: an autonomous multi-agent swarm that turns a doctor's note into an actual solved social intervention."*
 
 ### 2. simple Walkthrough 
